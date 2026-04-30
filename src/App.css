@@ -1,0 +1,64 @@
+/* Removes default browser spacing */
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+.main-wrapper {
+  display: flex;
+  justify-content: center; /* Horizontal center */
+  align-items: center;     /* Vertical center */
+  min-height: 100vh;
+  transition: background-color 0.5s ease; /* Smooth color transition */
+}
+
+.content-box {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);        
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  
+
+  width: fit-content; 
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin: 0;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  text-transform: capitalize;
+}
+
+.color_name {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; 
+  gap: 15px;
+  justify-content: center;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 12px 20px;
+  border: 2px solid white;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1); 
+}
+
+/* Color classes (Keeping your !important as requested) */
+.red_color { background-color: red !important; }
+.blue_color { background-color: blue !important; }
+.green_color { background-color: green !important; }
+.pink_color { background-color: pink !important; }
+.yellow_color { background-color: yellow !important; }
